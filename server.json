@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.turnazeynep081/mcp-wallet-risk-check",
+  "title": "Crypto Wallet Risk Checker",
+  "description": "Analyze public wallet activity and outline risk indicators for a wallet.",
+  "version": "1.0.0",
+  "websiteUrl": "https://amlscanwallet.top",
+  "repository": {
+    "url": "https://github.com/turnazeynep081/mcp-wallet-risk-check",
+    "source": "github",
+    "id": "1511265453"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "mcp-wallet-risk-check",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "runtimeHint": "npx"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "mcp-wallet-risk-check",
+  "version": "1.0.0",
+  "mcpName": "io.github.turnazeynep081/mcp-wallet-risk-check",
+  "description": "Analyze public wallet activity and outline risk indicators for a wallet.",
+  "keywords": [
+    "wallet",
+    "risk",
+    "blockchain",
+    "security",
+    "address",
+    "crypto",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "crypto"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Zeynep Turna",
+    "email": "turnazeynep081@users.noreply.github.com"
+  },
+  "type": "module",
+  "bin": {
+    "mcp-wallet-risk-check": "index.mjs"
+  },
+  "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/turnazeynep081/mcp-wallet-risk-check.git"
+  },
+  "homepage": "https://amlscanwallet.top"
+}
